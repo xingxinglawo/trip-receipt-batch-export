@@ -1,0 +1,21 @@
+{
+  "request": {
+    "orders": [
+      "T1",
+      "T1",
+      "T2",
+      "T3"
+    ]
+  },
+  "expectedEntries": [
+    "T1.json",
+    "T2.json",
+    "issues.json"
+  ],
+  "expectedIssues": [
+    {
+      "order": "T3",
+      "reason": "not_found"
+    }
+  ]
+}
